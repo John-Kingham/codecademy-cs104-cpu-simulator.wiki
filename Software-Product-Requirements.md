@@ -1,3 +1,4 @@
+Some initial high-level requirements were supplied by Codecademy. These are listed below, with some additional details to make them more specific.
 # Functional Requirements
 The system should:
 ## (F-Req1) Implement an instruction set architecture (ISA) that can process a subset of MIPS Instructions
